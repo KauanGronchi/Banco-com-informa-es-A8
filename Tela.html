@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuscarA8 | Buscador de Perfis</title>
+    <link rel="stylesheet" href="tela.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>Integrantes A*8</h1>
+            <button id="theme-slider">Alterar Tema</button>
+        </header>
+
+        <section class="search-area">
+            <input type="text" id="inputUser" placeholder="Digite o usuário A8">
+            <button onclick="buscarUsuario()">Buscar</button>
+        </section>
+
+        <section id="result" class="result-area">
+            <p class="placeholder-text">Busque um Membro</p>
+        </section>
+    </main>
+
+    <script src="Banco.js"></script>
+    <script src="Buscar.js"></script>
+</body>
+</html>
